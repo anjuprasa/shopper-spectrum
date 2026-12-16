@@ -1,0 +1,63 @@
+{
+  "rows_clean": 392692,
+  "customers": 4338,
+  "products_recommendable": 2773,
+  "date_min": "2022-12-01",
+  "date_max": "2023-12-09",
+  "snapshot_date": "2023-12-10",
+  "total_revenue": 8887208.89,
+  "k": 4,
+  "inertia": 3939.05,
+  "silhouette": 0.3375,
+  "davies_bouldin": 1.0086,
+  "calinski_harabasz": 3328.34,
+  "silhouette_by_k": {
+    "2": 0.4328,
+    "3": 0.3365,
+    "4": 0.3375,
+    "5": 0.3162,
+    "6": 0.3124,
+    "7": 0.3092,
+    "8": 0.3033
+  },
+  "recommender_eval": {
+    "users_tested": 500,
+    "top_k": 10,
+    "hit_rate_item_cf": 0.198,
+    "hit_rate_popularity_baseline": 0.052
+  },
+  "segments": [
+    {
+      "Segment": "At-Risk",
+      "Customers": 1622,
+      "Avg_Recency": 181.51,
+      "Avg_Frequency": 1.32,
+      "Avg_Monetary": 341.0,
+      "Share_%": 37.4
+    },
+    {
+      "Segment": "High-Value",
+      "Customers": 713,
+      "Avg_Recency": 12.17,
+      "Avg_Frequency": 13.75,
+      "Avg_Monetary": 8088.02,
+      "Share_%": 16.4
+    },
+    {
+      "Segment": "Occasional",
+      "Customers": 837,
+      "Avg_Recency": 17.7,
+      "Avg_Frequency": 2.19,
+      "Avg_Monetary": 557.32,
+      "Share_%": 19.3
+    },
+    {
+      "Segment": "Regular",
+      "Customers": 1166,
+      "Avg_Recency": 71.64,
+      "Avg_Frequency": 4.08,
+      "Avg_Monetary": 1801.78,
+      "Share_%": 26.9
+    }
+  ]
+}
